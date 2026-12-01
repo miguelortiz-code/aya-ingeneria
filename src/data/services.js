@@ -63,6 +63,17 @@ export const services = [
       'Suministro, instalación y mantenimiento de calderas eléctricas para agua caliente sanitaria, ideales donde no hay disponibilidad de gas natural.',
     color: 'blue',
   },
+
+  {
+    id: 9,
+    icon: 'BatteryCharging',
+    title: 'Sistemas Fotovoltaicos',
+    // TODO: completar con los tipos de clientes cuando el cliente los confirme
+    // (por ejemplo: "para hogares, empresas e industria")
+    description:
+      'Diseño, suministro e instalación de sistemas solares fotovoltaicos completos, conectados a la red o aislados con baterías, para generar su propia energía eléctrica a partir del sol.',
+    color: 'green',
+  },  
 ]
 
 
