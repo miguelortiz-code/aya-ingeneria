@@ -64,6 +64,7 @@ export const projects = [
   {
     id: 1, slug: 'clinica-cardio-infantil',
     name: 'Clínica Cardio Infantil', location: 'Bogotá, Colombia', category: 'Sector Salud',
+    services: ['sistemas-solares-colectores', 'termotanques-acero-inoxidable'],
     description: 'Sistema solar térmico con colectores tipo Heat Pipe y seis termotanques en acero inoxidable, con 16.000 L de almacenamiento de agua caliente.',
     fullDescription: 'Proyecto de instalación de un sistema solar térmico de alta capacidad para la Clínica Cardio Infantil en Bogotá. Se instalaron colectores tipo Heat Pipe de alta eficiencia junto con seis termotanques de almacenamiento en acero inoxidable: dos de 2.500 litros, tres de 3.000 litros y uno de 2.000 litros, para una capacidad total de 16.000 litros. El sistema garantiza el suministro continuo de agua caliente sanitaria para las instalaciones clínicas y cumple con los estándares de higiene hospitalaria.',
     tags: ['Heat Pipe', 'Sistema Solar', '16.000 L'],
@@ -74,6 +75,7 @@ export const projects = [
   {
     id: 2, slug: 'hotel-las-americas-san-andres',
     name: 'Hotel Las Américas', location: 'San Andrés, Colombia', category: 'Sector Hotelero',
+    services: ['termotanques-acero-inoxidable', 'aislamiento-termico'],
     description: 'Suministro e instalación de dos termotanques de almacenamiento de agua caliente de 5.000 L cada uno, con aislamiento térmico.',
     fullDescription: 'Para el Hotel Las Américas en la isla de San Andrés se realizó el suministro e instalación de dos termotanques de almacenamiento de agua caliente de 5.000 litros cada uno, fabricados en acero inoxidable 304. El proyecto incluyó aislamiento térmico de alto rendimiento para minimizar pérdidas de calor en el ambiente costero tropical.',
     tags: ['Termotanques', 'Aislamiento Térmico', '10.000 L total'], icon: '🏨',
@@ -84,6 +86,7 @@ export const projects = [
   {
     id: 3, slug: 'santa-teresa-de-jornet',
     name: 'Santa Teresa de Jornet', location: 'Colombia', category: 'Comunidad Religiosa',
+    services: ['sistemas-solares-colectores'],
     description: 'Sistema central de agua caliente de 3.000 L con colectores tipo mariposa para suministro permanente de agua caliente sanitaria.',
     fullDescription: 'La comunidad religiosa Santa Teresa de Jornet contó con la instalación de un sistema central de agua caliente de alta eficiencia. Se instalaron colectores solares tipo mariposa junto con un sistema de almacenamiento de 3.000 litros. El sistema proporciona agua caliente sanitaria permanente para todas las dependencias de la comunidad, reduciendo considerablemente el consumo de gas.',
     tags: ['Colectores Mariposa', 'Agua Caliente Central', '3.000 L'], icon: '🏛️',
@@ -94,6 +97,7 @@ export const projects = [
   {
     id: 4, slug: 'colegio-agustinos-recoletos',
     name: 'San Agustino colegio Suba', location: 'Bogotá, Colombia', category: 'Sector Educativo',
+    services: ['sistemas-solares-colectores'],
     description: 'Sistema solar de 1.000 L con colectores tipo placa plana para suministro de agua caliente en instalaciones deportivas y sanitarias.',
     fullDescription: 'En San Agustino colegio Suba se instaló un sistema solar de placa plana de 1.000 litros. Los colectores fueron seleccionados por su óptimo rendimiento en el clima bogotano. El sistema abastece de agua caliente las duchas de las instalaciones deportivas y los servicios sanitarios del colegio.',
     tags: ['Placa Plana', 'Sistema Solar', '1.000 L'], icon: '🎓',
@@ -104,6 +108,7 @@ export const projects = [
   {
     id: 5, slug: 'finca-fin-del-afan-vergara',
     name: 'Finca El Fin del Afán', location: 'Vergara, Cundinamarca', category: 'Sector Rural',
+    services: ['sistemas-solares-colectores'],
     description: 'Sistema solar térmico de 800 L con colectores tipo placa plana para agua caliente sanitaria en entorno rural.',
     fullDescription: 'En la Finca El Fin del Afán, ubicada en Vergara, Cundinamarca, se instaló un sistema solar térmico compacto de 800 litros con colectores tipo placa plana. La instalación es completamente autónoma y no depende de la red de gas, ideal para zonas donde el suministro de combustible es limitado.',
     tags: ['Placa Plana', 'Solar Térmico', '800 L'], icon: '🌿',
@@ -114,6 +119,7 @@ export const projects = [
   {
     id: 6, slug: 'clinica-americas-del-sur-envigado',
     name: 'Clínica Américas del Sur', location: 'Envigado, Antioquia', category: 'Sector Salud',
+    services: ['termotanques-acero-inoxidable'],
     description: 'Fabricación de 2 termotanques en acero inoxidable de 20.000 L cada uno para suministro de agua caliente hospitalaria.',
     fullDescription: 'Fabricación de 2 termotanques en acero inoxidable 316L de 20.000 litros cada uno para la Clínica Américas del Sur. Diseñados bajo estrictos estándares hospitalarios con acabados sanitarios internos y sistemas de control de temperatura integrados. Uno de los proyectos de mayor escala realizados por AYA Ingeniería.',
     tags: ['Acero Inoxidable', 'Gran Escala', '40.000 L total'], icon: '🏥',
@@ -124,6 +130,7 @@ export const projects = [
   {
     id: 7, slug: 'mederi-hospital-universitario',
     name: 'Méderi Hospital Universitario', location: 'Barrios Unidos, Bogotá', category: 'Sector Salud',
+    services: ['termotanques-acero-inoxidable'],
     description: 'Fabricación de termotanque en acero inoxidable de 5.000 L para almacenamiento de agua caliente en importante hospital universitario.',
     fullDescription: 'Para el Méderi Hospital Universitario en Bogotá, AYA Ingeniería fabricó un termotanque de alta calidad en acero inoxidable 304 con capacidad de 5.000 litros. El proyecto incluyó la instalación, pruebas hidráulicas y puesta en marcha del sistema de agua caliente sanitaria.',
     tags: ['Termotanque', 'Acero Inoxidable', '5.000 L'], icon: '🏨',
@@ -134,6 +141,7 @@ export const projects = [
   {
     id: 8, slug: 'glamping-magiclove-san-francisco',
     name: 'Glamping Magiclove', location: 'San Francisco, Cundinamarca', category: 'Ecoturismo',
+    services: ['sistemas-solares-colectores'],
     description: 'Instalación de colectores solares para sistema de agua caliente en glamping ecológico.',
     fullDescription: 'El Glamping Magiclove integra la energía solar en su propuesta ecoturística. AYA Ingeniería instaló un sistema de colectores solares que abastece todas las unidades de alojamiento. El diseño mantiene armonía con el entorno natural y complementa la filosofía ecológica del establecimiento.',
     tags: ['Colectores Solares', 'Ecoturismo', 'Sostenible'], icon: '🏕️',
@@ -144,6 +152,7 @@ export const projects = [
   {
     id: 9, slug: 'casa-vacacional-silvania',
     name: 'Casa Vacacional', location: 'Silvania, Cundinamarca', category: 'Residencial',
+    services: ['sistemas-solares-colectores'],
     description: 'Sistema de colectores solares para calentamiento de agua en casa vacacional.',
     fullDescription: 'Para una casa vacacional en Silvania, Cundinamarca, se diseñó e instaló un sistema residencial de colectores solares compacto y eficiente. El municipio de Silvania cuenta con excelente radiación solar durante la mayor parte del año, haciendo de este sistema una inversión altamente rentable con retorno en menos de 3 años.',
     tags: ['Colectores Solares', 'Residencial', 'Eficiencia'], icon: '🏡',
@@ -154,6 +163,7 @@ export const projects = [
   {
     id: 10, slug: 'piscina-yerbabuena-cundinamarca',
     name: 'Piscina Yerbabuena', location: 'Yerbabuena, Cundinamarca', category: 'Recreativo',
+    services: ['climatizacion-piscinas'],
     description: 'Instalación de calentadores solares para climatización de piscina con energía limpia y renovable.',
     fullDescription: 'Climatización de piscina en Yerbabuena con calentadores solares de alta superficie para mantener temperatura confortable durante todo el año. El sistema aprovecha la irradiación solar del altiplano cundinamarqués. Resultado: piscina climatizada con energía 100% renovable, sin costos de gas y con mínimo mantenimiento.',
     tags: ['Calentadores Solares', 'Piscina', 'Climatización'], icon: '🏊',
@@ -164,6 +174,7 @@ export const projects = [
   {
     id: 11, slug: 'clinica-americas-medellin',
     name: 'Clínica americas Medellín', location: 'Medellin, Envigado', category: 'Sector Salud',
+    services: [],  // TODO: completar cuando se tengan los datos reales del proyecto
     description: 'Sistema solar térmico con colectores tipo Heat Pipe y termotanque de almacenamiento de agua caliente de 3.000 L.',
     fullDescription: 'Proyecto de instalación de sistema solar térmico de alta capacidad para la Clínica americas Medellín en Envigado. Se instalaron colectores tipo Heat Pipe de alta eficiencia junto con un termotanque de almacenamiento de 3.000 litros en acero inoxidable. El sistema garantiza suministro continuo de agua caliente sanitaria para las instalaciones clínicas, cumpliendo con todos los estándares de higiene hospitalaria.',
     tags: ['Heat Pipe', 'Sistema Solar', '3.000 L'],
@@ -174,6 +185,7 @@ export const projects = [
   {
     id: 12, slug: 'Hotel-chinauta-real',
     name: 'Hotel Chinauta Real', location: 'Chinauta, Cundinamarca', category: 'Sector Hotelero',
+    services: [],  // TODO: completar cuando se tengan los datos reales del proyecto
     description: 'Sistema solar térmico con colectores tipo Heat Pipe y termotanque de almacenamiento de agua caliente de 3.000 L.',
     fullDescription: 'Proyecto de instalación de sistema solar térmico de alta capacidad para la Clínica americas Medellín en Envigado. Se instalaron colectores tipo Heat Pipe de alta eficiencia junto con un termotanque de almacenamiento de 3.000 litros en acero inoxidable. El sistema garantiza suministro continuo de agua caliente sanitaria para las instalaciones clínicas, cumpliendo con todos los estándares de higiene hospitalaria.',
     tags: ['Heat Pipe', 'Sistema Solar', '3.000 L'],
