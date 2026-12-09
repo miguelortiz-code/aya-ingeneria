@@ -6,6 +6,8 @@ import ProjectDetail from './components/pages/ProjectDetail'
 import Gallery from './components/pages/Gallery'
 import PrivacyPolicy    from './components/pages/PrivacyPolicy'
 import TermsConditions  from './components/pages/TermsConditions'
+import ServicesList from './components/pages/ServicesList'
+import ServiceDetail from './components/pages/ServiceDetail'
 
 /**
  * App — Root router
@@ -20,6 +22,8 @@ function App() {
       <ScrollToTop />  {/* ← agrega aquí, antes de Routes */}
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/servicios" element={<ServicesList />} />
+        <Route path="/servicios/:slug" element={<ServiceDetail />} />
         <Route path="/proyectos" element={<ProjectsList />} />
         <Route path="/proyectos/:slug" element={<ProjectDetail />} />
         <Route path="/galeria" element={<Gallery />} />

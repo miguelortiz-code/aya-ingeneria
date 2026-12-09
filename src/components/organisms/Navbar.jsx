@@ -6,7 +6,7 @@ import { Button } from '../atoms/Button'
 const navItems = [
   { href: '/#inicio',    label: 'Inicio',    scroll: 'inicio' },
   { href: '/#nosotros',  label: 'Nosotros',  scroll: 'nosotros' },
-  { href: '/#servicios', label: 'Servicios', scroll: 'servicios' },
+  { href: '/servicios', label: 'Servicios', route: true },
   { href: '/proyectos',  label: 'Proyectos', route: true },
   { href: '/galeria',    label: 'Galería',   route: true },
   { href: '/#contacto',  label: 'Contacto',  scroll: 'contacto' },

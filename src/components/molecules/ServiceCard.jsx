@@ -1,18 +1,21 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 import { SolarIcon } from '../atoms/SolarIcon'
 import { useInView } from '../../hooks/useInView'
+import { ArrowRight } from 'lucide-react'
 
 /**
  * Molecule: ServiceCard
  * Displays a single service with icon, title and description
  */
-export function ServiceCard({ icon, title, description, index = 0 }) {
+export function ServiceCard({ icon, slug, title, description, index = 0 }) {
   const { ref, inView } = useInView()
 
   return (
-    <div
+    <Link
+      to={`/servicios/${slug}`}
       ref={ref}
-      className={`group relative glass-card solar-border p-6 hover:border-solar-500/60 transition-all duration-500 hover:-translate-y-2 hover:shadow-card-hover cursor-default
+      className={`group relative glass-card solar-border p-6 hover:border-solar-500/60 transition-all duration-500 hover:-translate-y-2 hover:shadow-card-hover cursor-pointer
         ${inView ? 'animate-fade-up opacity-100' : 'opacity-0'}
       `}
       style={{ animationDelay: `${index * 80}ms`, animationFillMode: 'both' }}
@@ -33,10 +36,17 @@ export function ServiceCard({ icon, title, description, index = 0 }) {
         {description}
       </p>
 
+      {/* Link hint */}
+      <span
+        className="relative inline-flex items-center gap-1.5 mt-4 font-heading font-semibold text-sm"
+        style={{ color: 'var(--accent-primary)' }}
+      >
+        Ver servicio
+        <ArrowRight size={14} className="transition-transform duration-300 group-hover:translate-x-1" />
+      </span>
+
       {/* Bottom accent */}
-      <div className="absolute bottom-0 left-6 right-6 h-px bg-gradient-to-r from-transparent via-solar-500/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-    </div>
+      <div className="absolute bottom-0 left-6 right-6 h-px bg-linear-to-r from-transparent via-solar-500/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+    </Link>
   )
 }
-
-

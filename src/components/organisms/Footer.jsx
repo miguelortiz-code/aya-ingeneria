@@ -13,13 +13,13 @@ const navSections = [
   },
   {
     title: 'Servicios',
-    links: [
-      { label: 'Sistemas Solares', href: '#servicios' },
-      { label: 'Calderas a Gas', href: '#servicios' },
-      { label: 'Climatización Piscinas', href: '#servicios' },
-      { label: 'Termotanques Acero', href: '#servicios' },
-      { label: 'Generadores Vapor', href: '#servicios' },
-      { label: 'Mantenimiento', href: '#servicios' },
+     links: [
+      { label: 'Sistemas Solares', to: '/servicios/sistemas-solares-colectores' },
+      { label: 'Calderas a Gas', to: '/servicios/calderas-a-gas' },
+      { label: 'Climatización Piscinas', to: '/servicios/climatizacion-piscinas' },
+      { label: 'Termotanques Acero', to: '/servicios/termotanques-acero-inoxidable' },
+      { label: 'Generadores Vapor', to: '/servicios/generadores-vapor-turcos' },
+      { label: 'Sistemas Fotovoltaicos', to: '/servicios/sistemas-fotovoltaicos' },
     ],
   },
   {
@@ -114,24 +114,44 @@ export function Footer() {
                 {section.title}
               </h4>
               <ul className="space-y-3">
-                {section.links.map((link) => (
-                  <li key={link.label}>
-                    <a
-                      href={link.href}
-                      onClick={(e) => { e.preventDefault(); scrollTo(link.href) }}
-                      className="font-body text-sm flex items-center gap-1.5 group transition-colors duration-200"
-                      style={{ color: 'var(--text-faint)' }}
-                      onMouseEnter={e => e.currentTarget.style.color = 'var(--accent-primary)'}
-                      onMouseLeave={e => e.currentTarget.style.color = 'var(--text-faint)'}
-                    >
+                {section.links.map((link) => {
+                  const linkProps = {
+                    className: 'font-body text-sm flex items-center gap-1.5 group transition-colors duration-200',
+                    style: { color: 'var(--text-faint)' },
+                    onMouseEnter: e => (e.currentTarget.style.color = 'var(--accent-primary)'),
+                    onMouseLeave: e => (e.currentTarget.style.color = 'var(--text-faint)'),
+                  }
+
+                  const content = (
+                    <>
                       <ArrowRight size={11}
                         className="opacity-0 group-hover:opacity-100 transition-opacity duration-200"
                         style={{ color: 'var(--accent-primary)' }}
                       />
                       {link.label}
-                    </a>
-                  </li>
-                ))}
+                    </>
+                  )
+
+                  return (
+                    <li key={link.label}>
+                      {link.to ? (
+                        // Enlace a otra página (servicios)
+                        <Link to={link.to} {...linkProps}>
+                          {content}
+                        </Link>
+                      ) : (
+                        // Enlace a una sección del home (scroll)
+                        <a
+                          href={link.href}
+                          onClick={(e) => { e.preventDefault(); scrollTo(link.href) }}
+                          {...linkProps}
+                        >
+                          {content}
+                        </a>
+                      )}
+                    </li>
+                  )
+                })}
               </ul>
             </div>
           ))}

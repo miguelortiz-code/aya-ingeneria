@@ -30,6 +30,7 @@ export function Services() {
           {services.map((service, i) => (
             <ServiceCard
               key={service.id}
+              slug={service.slug}
               icon={service.icon}
               title={service.title}
               description={service.description}
